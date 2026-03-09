@@ -2,24 +2,36 @@
 
 API simples para gerenciamento de pedidos desenvolvida em Node.js utilizando Express.
 
-## Instalação
-
-npm install
-
 ## Executar o projeto
 
 node server.js
 
 Servidor disponível em:
+
 http://localhost:3000
 
 ## Endpoints
 
-POST /order  
-Cria um novo pedido.
+### Criar pedido
 
-GET /order/list  
-Lista todos os pedidos.
+POST /order
 
-GET /order/:id  
-Busca um pedido pelo ID.
+### Buscar pedido por ID
+
+GET /order/:id
+
+Exemplo:
+
+GET /order/v10089016vdb
+
+### Listar pedidos
+
+GET /order/list
+
+### Atualizar pedido
+
+PUT /order/:id
+
+### Deletar pedido
+
+DELETE /order/:id
